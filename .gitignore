@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+UCI HAR Dataset/
+*.zip
+*.csv
+
+.vscode/
+.idea/
